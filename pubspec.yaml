@@ -1,0 +1,25 @@
+name: star_puzzle
+description: "Star Puzzle: Constellations — a fair color-sort puzzle with constellation collection."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.12.0
+  shared_preferences: ^2.5.3
+  audioplayers: ^6.5.1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
